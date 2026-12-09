@@ -1,0 +1,6 @@
+{
+  "name": "Outlier — Imposter Word Game",
+  "description": "A real-time multiplayer social deduction party game. Scan a QR code to join the room seamlessly—everyone gets the same secret word except the imposter.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
